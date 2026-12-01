@@ -6,7 +6,7 @@ import random
 GTP_PORT = 2152  
 PFCP_PORT = 8805  
 PFCP_VERSION = 1  
-PFCP_DELETE_SESSION_REQUEST = 0x41  
+PFCP_DELETE_SESSION_REQUEST = 0x21
 
 def create_malicious_gtp_u_packet(ue_ip, upf_ip, spoofed_teid):
  
