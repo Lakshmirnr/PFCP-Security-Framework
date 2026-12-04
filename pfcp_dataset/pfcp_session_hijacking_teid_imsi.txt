@@ -1,7 +1,7 @@
 PFCP Session Hijacking via TEID and IMSI Manipulation
 
 
-Legitimate PFCP Session Modification Request
+Legitimate PFCP Session Deletion Request
 --------------------------------------------
 
 Frame 4017: 142 bytes on wire (1136 bits), 142 bytes captured
@@ -14,7 +14,7 @@ User Datagram Protocol
     Dst Port: 8805
 PFCP
     Version: 1
-    Message Type: Session Modification Request (52)
+    Message Type: Session Deletion Request (52)
     SEID: 0x00000000000491F4
     Sequence Number: 0x0007A1
     Information Elements
@@ -28,7 +28,7 @@ PFCP
             FAR ID: 1
 
 
-Forged PFCP Session Modification Request
+Forged PFCP Session Deletion Request
 ----------------------------------------
 
 Frame 4018: 142 bytes on wire (1136 bits), 142 bytes captured
@@ -66,6 +66,6 @@ SEID                     0x00000000000491F4      0x00000000000491F4
 Sequence Number          0x0007A1                0x0007A2
 TEID                     0x4A7C92D1              0x9B31E7A4
 IMSI                     404450123456789         404450987654321
-Message Type             Session Modification    Session Modification
+Message Type             Session Deletion    Session Deletion
 
 
